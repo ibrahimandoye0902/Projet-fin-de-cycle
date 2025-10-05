@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma page Basket</title>
+</head>
+<body>
+    <h1>Bienvenue sur ma page basketball</h1>
+
+   <p>Le basketball est mon sport prefere. J'aime le basket car il me passionne , me motive et m'apprend l'esprit d'equipe. Chaque match est une occasion de me depasser et de vivre pleinement mon amour pour ce sport.</p>
+    
+    <img src="img/image.jfif" alt="ballon de basket">
+
+    <style>
+       
+       h1{
+           text-align:center;
+           color:red;
+       }
+
+       p{
+          text-align: center;
+          color: red;
+          font-size:larger;
+          
+       }
+
+       button{
+               font-size: 16px;
+               padding: auto;
+               color: red;
+               background-color:white;
+               border-radius: 5px;
+               border: 2px solid;
+       }
+
+    </style>
+
+    <button onclick="afficherMessage()">Clique moi</button>
+
+    <p id="Message"></p>
+
+    <script>
+
+        function afficherMessage() {
+
+         document.getElementById("Message").textContent = " Le basket est un sport incroyable."
+
+        }
+
+    </script>
+
+
+    
+    
+
+</body>
+</html>
